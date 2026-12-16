@@ -2,6 +2,6 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=javascript,typescript,python,rust,nodejs,express,mysql,postgres,mongodb,docker" />
+    <img src="https://skillicons.dev/icons?i=typescript,python,rust,nodejs,express,postgres,mongodb,docker,gcp" />
   </a>
 </p>
